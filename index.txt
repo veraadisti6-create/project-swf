@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Project Adobe Animate AS3</title>
+
+  
+  <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+</head>
+
+<body style="text-align:center; font-family:Arial;">
+  <h2>Project Adobe Animate AS3 (Ruffle)</h2>
+
+  
+  <embed src="project.swf" width="800" height="600">
+
+</body>
+</html>
